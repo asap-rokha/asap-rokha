@@ -40,7 +40,7 @@ Plus a custom order screen for their workshop: **bouquet assembly time cut from 
 
 #### Also shipped
 
-[Silk Road International School](https://srischicago.org) website · TakuFood Telegram ordering bot · [Pomodoro Timer](https://github.com/asap-rokha/pomodoro-timer) (open source, React)
+[Silk Road International School](https://srischicago.org) website · TakuFood Telegram ordering bot
 
 <sub>Client code is private. Happy to walk through it on a call.</sub>
 
